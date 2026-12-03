@@ -305,3 +305,4 @@ find /workspace/project/website-boilerplate/
 cp --help
 cp -r website-boilerplate/ toms-website
 ls --color=auto
+find toms-website/
