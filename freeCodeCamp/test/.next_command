@@ -277,3 +277,5 @@ echo Yay!
 print
 print I finished the boilerplate!
 echo I finished the boilerplate!
+print one mere thing
+echo one more thing...
