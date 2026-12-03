@@ -317,3 +317,4 @@ __vsc_prompt_cmd_original
 cp toms-website /mnt/c/Users/mohammad/Code/
 cp -r toms-website /mnt/c/Users/mohammad/Code/
 clear
+echo goodbye terminal
