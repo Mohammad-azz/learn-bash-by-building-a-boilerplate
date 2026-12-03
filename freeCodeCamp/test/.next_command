@@ -292,3 +292,14 @@ __vsc_prompt_cmd_original
 ls --color=auto
 mv website/ website-boilerplate
 ls --color=auto
+help copy
+help cp
+pwd
+ls --color=auto /
+find /workspace
+pwd
+find /workspace/project/
+pwd
+ls --color=auto
+find /workspace/project/website-boilerplate/
+cp --help
