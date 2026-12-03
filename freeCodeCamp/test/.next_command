@@ -44,3 +44,4 @@ ls --color=auto
 df freeCodeCamp/
 cd freeCodeCamp/
 pwd
+ls --color=auto
