@@ -131,3 +131,6 @@ cd ..
 ls --color=auto
 rm background.jpg
 ls --color=auto
+mv header.png images/
+mv images/header.png .
+cp header.png images/
