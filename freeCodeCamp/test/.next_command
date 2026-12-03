@@ -318,3 +318,4 @@ cp toms-website /mnt/c/Users/mohammad/Code/
 cp -r toms-website /mnt/c/Users/mohammad/Code/
 clear
 echo goodbye terminal
+exit
