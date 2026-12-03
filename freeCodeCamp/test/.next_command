@@ -281,3 +281,6 @@ print one mere thing
 echo one more thing...
 echo I made this boilerplate >> README.md
 more README.md
+echo form the command line >> README.md
+echo I made this boilerplate > README.md
+echo from the command line >> README.md
