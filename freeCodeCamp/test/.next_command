@@ -319,3 +319,16 @@ cp -r toms-website /mnt/c/Users/mohammad/Code/
 clear
 echo goodbye terminal
 exit
+[ -d "$HOME/bin" ]
+[ -d "$HOME/.local/bin" ]
+echo -n c70dd762-75b6-4bd0-b2be-15ec63ee69c2
+cat /proc/self/environ
+echo -n c70dd762-75b6-4bd0-b2be-15ec63ee69c2
+[ -d "$HOME/bin" ]
+[ -d "$HOME/.local/bin" ]
+echo -n d09e32da-a5e4-45da-aa60-36b73245b25f
+cat /proc/self/environ
+echo -n d09e32da-a5e4-45da-aa60-36b73245b25f
+[ -d "$HOME/bin" ]
+[ -d "$HOME/.local/bin" ]
+'/vscode/vscode-server/bin/linux-x64/fd90a6deb021003d28f232fd2199a70348aa3d28/node' -p '"8de75c60abd3" + JSON.stringify(process.env) + "8de75c60abd3"'
