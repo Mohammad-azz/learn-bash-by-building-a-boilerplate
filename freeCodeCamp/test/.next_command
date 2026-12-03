@@ -179,3 +179,5 @@ find -name src
 tree
 find
 cd client/
+__vsc_prompt_cmd_original
+mkdir assets
