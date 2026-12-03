@@ -203,3 +203,5 @@ rm backfround.jpg
 touch background.jpg
 cd ../../..
 cd images/
+__vsc_prompt_cmd_original
+ls --color=auto
