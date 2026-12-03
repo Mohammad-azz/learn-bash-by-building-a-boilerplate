@@ -255,3 +255,4 @@ rm --help
 rm -fr fonts
 mkdir fonts
 rm -r fonts
+ls --color=auto
