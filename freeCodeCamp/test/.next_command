@@ -50,3 +50,13 @@ pwd
 ls --color=auto
 cd ..
 ls --color=auto
+__vsc_prompt_cmd_original
+more test
+__vsc_prompt_cmd_original
+ls --color=auto
+more pachage.json
+more package
+cd test/
+ls --color=auto
+cd ..
+more package.json
