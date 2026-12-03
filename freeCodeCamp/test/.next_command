@@ -265,3 +265,10 @@ touch server.js/
 rm server.js/
 rmdir server.js/
 touch server.js
+__vsc_prompt_cmd_original
+touch READ.ME
+rm READ.ME
+touch READMD.md
+rm READMD.md
+rm README.md
+touch README.md
