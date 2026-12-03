@@ -183,3 +183,18 @@ __vsc_prompt_cmd_original
 mkdir assets
 cd assets/
 mkdir images
+cd
+cd im
+ls --color=auto
+cd ..
+find -name images
+ls --color=auto
+ls --color=auto ..
+cd /workspace/project/website
+ls --color=auto
+ls --color=auto -r
+ls --color=auto -R
+cd client/
+cd assets/
+mkdir images
+cd images/
