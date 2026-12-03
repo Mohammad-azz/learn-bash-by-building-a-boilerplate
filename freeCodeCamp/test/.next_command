@@ -249,3 +249,6 @@ rmdir client/assets/fonts/lato-bold.ttf
 touch client/assets/fonts/lato-bold.ttf
 touch client/assets/fonts/lato-light.ttf
 find
+rm -f fonts
+rm -fr fonts
+rm --help
