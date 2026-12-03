@@ -198,3 +198,6 @@ cd client/
 cd assets/
 mkdir images
 cd images/
+touch backfround.jpg
+rm backfround.jpg
+touch background.jpg
