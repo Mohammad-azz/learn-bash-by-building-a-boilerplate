@@ -121,3 +121,4 @@ rm freeCodeCamp.sbg
 rm freeCodeCamp.svg
 touch freeCodeCamp.svg
 ls --color=auto
+mkdir images
