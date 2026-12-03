@@ -252,3 +252,6 @@ find
 rm -f fonts
 rm -fr fonts
 rm --help
+rm -fr fonts
+mkdir fonts
+rm -r fonts
