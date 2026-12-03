@@ -257,3 +257,11 @@ mkdir fonts
 rm -r fonts
 ls --color=auto
 touch package.json
+mkdir server.js
+rm -f server.js/
+rm server.js/
+ls --color=auto
+touch server.js/
+rm server.js/
+rmdir server.js/
+touch server.js
