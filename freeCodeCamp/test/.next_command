@@ -60,3 +60,4 @@ cd test/
 ls --color=auto
 cd ..
 more package.json
+clear
