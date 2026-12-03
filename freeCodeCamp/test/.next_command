@@ -201,3 +201,4 @@ cd images/
 touch backfround.jpg
 rm backfround.jpg
 touch background.jpg
+cd ../../..
