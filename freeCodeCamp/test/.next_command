@@ -274,3 +274,6 @@ rm README.md
 touch README.md
 ls --color=auto
 echo Yay!
+print
+print I finished the boilerplate!
+echo I finished the boilerplate!
